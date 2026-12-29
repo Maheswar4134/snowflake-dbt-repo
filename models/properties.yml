@@ -7,6 +7,8 @@ sources:
     tables:
       - name: users
       - name: PERSON_SALES
+      - name: country_codes
+      - name: SCD_EG
 
 models:
   - name: users_tbl_filter
