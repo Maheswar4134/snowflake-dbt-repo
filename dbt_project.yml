@@ -8,3 +8,4 @@ models:
 seed-paths: ["seeds"]
 analysis-paths: ["analyses"]
 macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
