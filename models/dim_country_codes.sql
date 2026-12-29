@@ -1,0 +1,1 @@
+select * from {{ref("country_codes")}} where CountryCode in('IND','RUS')

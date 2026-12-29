@@ -1,0 +1,14 @@
+version: 2
+
+sources:
+  - name: guru_source
+    database: DB_ECOMM
+    schema: SC_ECOMM
+    tables:
+      - name: users
+      - name: PERSON_SALES
+
+models:
+  - name: users_tbl_filter
+    config:
+      materialized: table
