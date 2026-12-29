@@ -1,0 +1,8 @@
+version: 2
+
+seeds:
+  - name: names
+    config:
+      full_refresh: true
+      column_types:
+        Id: varchar(5)

@@ -1,2 +1,10 @@
 name: "guru_dbt_first_project"
+version: '1.0.0'
+config-version: 2
+profile: guru_dbt_first_project
 model-paths: ["models"]
+models: 
+  materialized : 'table'
+seed-paths: ["seeds"]
+analysis-paths: ["analyses"]
+macro-paths: ["macros"]
