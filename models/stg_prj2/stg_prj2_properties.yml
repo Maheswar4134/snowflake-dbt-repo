@@ -1,0 +1,11 @@
+version: 2
+sources:
+  - name: "guru_edtech_prj"
+    description: "this is a ecommerce edtech platform project - project2"
+    database: "DB_EDTECH"
+    schema: "SCH_EDTECH"
+    tables:
+      - name: "courses"
+      - name: "enrollments"
+      - name: "students"
+    
