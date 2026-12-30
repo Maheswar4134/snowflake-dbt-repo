@@ -1,1 +1,1 @@
-select *,'{{invocation_id}}' as invocation_id from {{source("guru_source","users")}} 
+select *,'{{invocation_id}}' as invocation_id,'{{run_started_at}}' as start_run_time from {{source("guru_source","users")}} 

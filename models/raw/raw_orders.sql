@@ -1,0 +1,1 @@
+select * from {{source("guru_project_raw","raw_orders")}}

@@ -1,0 +1,9 @@
+version: 2
+sources:
+  - name: "guru_project_stg"
+    database: "DB_ECOMM"
+    schema: "RAW_SCHEMA"
+    tables:
+      - name: "raw_customers"
+      - name: "raw_orders"
+      - name: "raw_payments"
