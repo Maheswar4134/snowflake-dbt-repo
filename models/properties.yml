@@ -9,8 +9,14 @@ sources:
       - name: PERSON_SALES
       - name: country_codes
       - name: SCD_EG
+      - name: pii_raw
 
 models:
   - name: users_tbl_filter
     config:
       materialized: table
+  - name: pii 
+    columns:
+      - name: ID
+        tests:
+          - unique
